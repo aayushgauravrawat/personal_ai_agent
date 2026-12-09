@@ -1,0 +1,25 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env*
+!frontend/.env.example
+
+# Whisper models
+models/*.bin
+
+# Audio recordings
+recordings/
+
+# OS files
+.DS_Store
